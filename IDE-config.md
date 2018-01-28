@@ -1,0 +1,5 @@
+TODO: find a way for different collaborators to share the same formatting rules. Otherwise we'll keep overwriting each other's changes whenever we let the IDE auto-format code.
+
+## Intellij
+### Start work on an issue directly from GitHub
+in the "Tools -> Tasks & Contexts" menu option you can add GitHub as a server. This way you can select "Open task" from the IDE and it will give you a listing of current issues that exist on GitHub. You can configure IntelliJ to update the issue state to In Progress and also create a local branch using the issue id (I've used the state updating with Jira but haven't seen that option with GitHub yet). When I did this IntelliJ initially gave an error related to credentials, but I used the "Create API token" option and it auto-populated the token and that made it work.
